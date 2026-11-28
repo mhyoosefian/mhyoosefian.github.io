@@ -1,9 +1,14 @@
 # News items, newest first. `date` is shown as written; `text` can use *italics* and [links](url).
 # Optional: `paper` (an id from _data/publications.yml) adds a [paper] link to the Publications page,
 # `slides` (a file in files/slides/) adds a [slides] link, and `video` (a file in files/slides/ or a YouTube link) adds a [video] link.
+# `award` (a link, e.g. to the NSF award page) adds an [award] link.
 - date: "Sep 2026"
   text: "Submitted *From Divergence to Provable Stability: Regularized Correntropy Kalman Filters* to the 2027 American Control Conference (ACC)."
   paper: regularized-correntropy
+- date: "May 2026"
+  text: "Building on my Ph.D. research on state estimation via dynamic programming, my advisor, Dr. Laurent Lessard, was awarded an NSF grant, *Optimization-Based Methods for State Estimation* (CMMI award 2544427)."
+  paper: dynamic-programming-estimation
+  award: https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2544427
 - date: "Dec 2025"
   text: "My advisor, Dr. Laurent Lessard, presented our paper *State Estimation for Linear Systems with Non-Gaussian Measurement Noise via Dynamic Programming* at the 2025 IEEE Conference on Decision and Control (CDC) in Rio de Janeiro, Brazil."
   paper: dynamic-programming-estimation
